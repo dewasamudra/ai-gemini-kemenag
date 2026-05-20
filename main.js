@@ -17,7 +17,7 @@ let output = document.querySelector('.output');
 form.onsubmit = async (ev) => {
   ev.preventDefault();
   output.textContent = 'Generating...';
-
+  
   try {
     // Load the image as a base64 string
     let imageUrl = form.elements.namedItem('chosen-image').value;
